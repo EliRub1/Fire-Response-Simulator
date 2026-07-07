@@ -142,34 +142,34 @@ The Arduino continuously transmits sensor information to Unity, allowing real-wo
 ---
 
 # 📸 Screenshots
-
+***********WILL BE ADDED SOON*****************
 ## Main Menu
 
-> *(Add screenshot here)*
+> SOON
 
 ---
 
 ## Instruction Screen
 
-> *(Add screenshot here)*
+> SOON
 
 ---
 
 ## Fire Simulation
 
-> *(Add screenshot here)*
+> SOON
 
 ---
 
 ## Guided Mode
 
-> *(Add screenshot here)*
+> SOON
 
 ---
 
 ## Arduino Fire Extinguisher
 
-> *(Add photo here)*
+> SOON
 
 ---
 
